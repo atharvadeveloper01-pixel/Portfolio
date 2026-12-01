@@ -8,7 +8,7 @@ import SectionHeading from "@/components/ui/SectionHeading";
 const FEATURES = [
   { icon: Code2, title: "Clean Code", body: "Readable, documented, and structured so future developers can pick it up without confusion." },
   { icon: Shield, title: "Production Quality", body: "Code that doesn't just work in demos — built to handle real users and edge cases." },
-  { icon: Database, title: "Firebase Expert", body: "Auth, Firestore, Storage, and push notifications — fully integrated and secured." },
+  { icon: Database, title: "Firebase Integration", body: "Auth, Firestore, Storage, and push notifications — set up properly with security rules." },
   { icon: Link, title: "API Integration", body: "REST APIs connected reliably with proper error handling, loading states, and retry logic." },
   { icon: Layers, title: "Scalable Architecture", body: "Provider-based state management and clean folder structures that grow with the project." },
   { icon: Clock, title: "Reliable Delivery", body: "I set realistic timelines and keep them — with regular updates throughout the project." },

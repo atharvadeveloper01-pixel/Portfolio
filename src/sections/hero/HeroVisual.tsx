@@ -1,6 +1,8 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { useEffect, useState } from "react";
+import Image from "next/image";
+import { AnimatePresence, motion } from "framer-motion";
 import { PROJECTS } from "@/constants/projects";
 
 const floatA = {
@@ -19,7 +21,21 @@ const fadeUp = (delay = 0) => ({
   transition: { duration: 0.8, delay, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] },
 });
 
+const HERO_SCREENS = [
+  { src: "/projects/mood-mesh/screens/gameplay_screen.webp", app: "Mood Mesh · Live on Play Store" },
+  { src: "/projects/novastore/screens/home_screen1.webp", app: "NovaStore · E-commerce UI" },
+  { src: "/projects/foodie/screens/home_screen1.webp", app: "Foodie · Food delivery UI" },
+  { src: "/projects/amazing-wallpapers/screens/home_screen.webp", app: "Amazing Wallpapers · Pexels API" },
+];
+
 export default function HeroVisual() {
+  const [active, setActive] = useState(0);
+
+  useEffect(() => {
+    const id = setInterval(() => setActive((i) => (i + 1) % HERO_SCREENS.length), 3500);
+    return () => clearInterval(id);
+  }, []);
+
   return (
     <div className="relative w-full flex items-center justify-center h-[480px] sm:h-[540px] lg:h-[620px]">
 
@@ -28,62 +44,33 @@ export default function HeroVisual() {
         <div className="h-80 w-80 rounded-full bg-accent/8 blur-[120px]" />
       </div>
 
-      {/* ── Phone frame ─────────────────────────── */}
+      {/* ── Phone: real app screenshots, cycling ─── */}
       <motion.div {...fadeUp(0.3)} className="relative z-10">
-        <div className="relative w-52 h-[420px] rounded-[2.5rem] border-2 border-zinc-700/80 bg-zinc-950 shadow-[0_32px_80px_-16px_rgba(0,0,0,0.8)] overflow-hidden">
-          {/* Status bar */}
-          <div className="flex items-center justify-between px-5 pt-4 pb-2">
-            <span className="text-[9px] text-zinc-400 font-medium">9:41</span>
-            <div className="flex gap-1">
-              <div className="w-3 h-1.5 rounded-sm bg-zinc-600" />
-              <div className="w-1.5 h-1.5 rounded-full bg-zinc-600" />
-            </div>
-          </div>
-
-          {/* App header */}
-          <div className="px-4 pb-3 border-b border-zinc-800">
-            <div className="h-2.5 w-20 rounded-full bg-accent/60 mb-1.5" />
-            <div className="h-2 w-28 rounded-full bg-zinc-700" />
-          </div>
-
-          {/* App content */}
-          <div className="px-4 pt-4 flex flex-col gap-3">
-            {/* Card 1 — active task */}
-            <div className="rounded-xl bg-accent/10 border border-accent/20 p-3">
-              <div className="h-2 w-16 rounded-full bg-accent/50 mb-2" />
-              <div className="h-2 w-24 rounded-full bg-zinc-700 mb-1" />
-              <div className="h-2 w-20 rounded-full bg-zinc-700" />
-              <div className="mt-2.5 flex items-center gap-1.5">
-                <div className="h-1.5 w-1.5 rounded-full bg-green-500" />
-                <div className="h-1.5 w-10 rounded-full bg-zinc-700" />
-              </div>
-            </div>
-
-            {/* Card 2 */}
-            <div className="rounded-xl bg-zinc-900 border border-zinc-800 p-3">
-              <div className="h-2 w-12 rounded-full bg-zinc-600 mb-2" />
-              <div className="h-2 w-full rounded-full bg-zinc-800 mb-1" />
-              <div className="h-2 w-3/4 rounded-full bg-zinc-800" />
-            </div>
-
-            {/* Card 3 */}
-            <div className="rounded-xl bg-zinc-900 border border-zinc-800 p-3">
-              <div className="h-2 w-12 rounded-full bg-zinc-600 mb-2" />
-              <div className="h-2 w-full rounded-full bg-zinc-800 mb-1" />
-              <div className="h-2 w-2/3 rounded-full bg-zinc-800" />
-            </div>
-          </div>
-
-          {/* Bottom nav bar */}
-          <div className="absolute bottom-0 left-0 right-0 flex justify-around items-center px-4 py-3 border-t border-zinc-800 bg-zinc-950">
-            {[0, 1, 2, 3].map((i) => (
-              <div
-                key={i}
-                className={`h-5 w-5 rounded-md ${i === 0 ? "bg-accent/70" : "bg-zinc-800"}`}
+        <div className="relative w-56 aspect-[9/19.5] drop-shadow-[0_32px_60px_rgba(0,0,0,0.75)]">
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={HERO_SCREENS[active].src}
+              initial={{ opacity: 0, scale: 0.97 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.97 }}
+              transition={{ duration: 0.5, ease: "easeOut" }}
+              className="absolute inset-0"
+            >
+              <Image
+                src={HERO_SCREENS[active].src}
+                alt={`${HERO_SCREENS[active].app} app screenshot`}
+                fill
+                sizes="224px"
+                className="object-contain"
+                priority={active === 0}
               />
-            ))}
-          </div>
+            </motion.div>
+          </AnimatePresence>
         </div>
+        {/* Which app is showing */}
+        <p className="mt-4 text-center text-[11px] font-medium text-zinc-500">
+          {HERO_SCREENS[active].app}
+        </p>
       </motion.div>
 
       {/* ── Floating card: Play Store ─── */}
@@ -136,7 +123,7 @@ export default function HeroVisual() {
           </div>
           <div>
             <p className="text-xs font-semibold text-zinc-100">Projects</p>
-            <p className="text-[10px] text-zinc-500">Built & shipped</p>
+            <p className="text-[10px] text-zinc-500">Apps built</p>
           </div>
         </div>
       </motion.div>

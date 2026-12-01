@@ -113,7 +113,11 @@ export interface Project {
     hero: string;
     screens: ProjectScreen[];
     gallery?: string[];
+    /** 1–2 screen filenames (from screens/) previewed on the home-page project card */
+    cardScreens?: string[];
   };
+  /** Shown as a label on the card, e.g. "UI Concept" for design-only builds */
+  label?: string;
   floatingCards: FloatingCard[]; // shown floating around hero phone
   architecture: ArchitectureNode[];
   challenges: ProjectChallenge[];

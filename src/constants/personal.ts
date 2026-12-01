@@ -11,7 +11,7 @@ export const PERSONAL = {
   email: "atharvajahagirdar1@gmail.com",
   github: "https://github.com/atharvajahagirdar1",
   linkedin: "https://www.linkedin.com/in/atharvajahagirdar",
-  availability: "Open to Internships & Freelance",
+  availability: "Available for freelance projects",
   institution: "IPS Academy, Indore",
   degree: "CSIT Undergraduate",
   startYear: 2025,

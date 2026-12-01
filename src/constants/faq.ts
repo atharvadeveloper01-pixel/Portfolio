@@ -2,11 +2,6 @@ import type { FAQItem } from "@/types";
 
 export const FAQ_ITEMS: FAQItem[] = [
   {
-    question: "Are you available for internships?",
-    answer:
-      "Yes. I am actively looking for Flutter Developer internship and full-time opportunities. I am available immediately and open to both remote and on-site positions across India.",
-  },
-  {
     question: "Can you build production-ready Flutter applications?",
     answer:
       "Yes. I have built Flutter applications with Firebase Authentication, Cloud Firestore real-time sync, REST API integration, Provider state management, and responsive UI — and published an app to the Google Play Store.",
@@ -14,7 +9,12 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: "Are you open to freelance projects?",
     answer:
-      "Yes. I take on freelance Flutter mobile application projects. Reach out via email or LinkedIn to discuss your requirements and timeline.",
+      "Yes — freelance Flutter work is my main focus. That includes new apps, Firebase or API integration, Figma-to-Flutter UI, bug fixes and Play Store publishing. I work comfortably with UK, EU and US time zones. Send me your requirements by email and I'll reply within 24 hours with a plan and quote.",
+  },
+  {
+    question: "Are you available for internships or full-time roles?",
+    answer:
+      "Yes. Alongside freelance work I'm open to Flutter Developer internships and full-time roles, remote or on-site in India.",
   },
   {
     question: "What does your development process look like?",

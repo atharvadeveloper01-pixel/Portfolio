@@ -6,16 +6,15 @@ export const SKILLS: Skill[] = [
   { name: "Dart", category: "Mobile", level: "Advanced", featured: true },
 
   // ── Backend & Cloud ──────────────────────────────
-  { name: "Firebase Auth", category: "Backend & Cloud", level: "Advanced", featured: true },
-  { name: "Cloud Firestore", category: "Backend & Cloud", level: "Advanced", featured: true },
-  { name: "REST API Integration", category: "Backend & Cloud", level: "Advanced", featured: true },
+  { name: "Firebase Auth", category: "Backend & Cloud", level: "Intermediate", featured: true },
+  { name: "Cloud Firestore", category: "Backend & Cloud", level: "Intermediate", featured: true },
+  { name: "REST API Integration", category: "Backend & Cloud", level: "Intermediate", featured: true },
   { name: "Node.js", category: "Backend & Cloud", level: "Beginner" },
 
   // ── State & Architecture ─────────────────────────
   { name: "Provider", category: "State & Architecture", level: "Intermediate" },
   { name: "MVVM", category: "State & Architecture", level: "Intermediate" },
   { name: "Clean Architecture", category: "State & Architecture", level: "Beginner" },
-  { name: "AI-assisted Dev", category: "State & Architecture", level: "Advanced" },
 
   // ── Languages ────────────────────────────────────
   { name: "Java", category: "Languages", level: "Intermediate" },
@@ -23,11 +22,11 @@ export const SKILLS: Skill[] = [
   { name: "HTML", category: "Languages", level: "Intermediate" },
   { name: "CSS", category: "Languages", level: "Intermediate" },
   { name: "JavaScript", category: "Languages", level: "Beginner" },
-  { name: "JSON", category: "Languages", level: "Advanced" },
+  { name: "JSON", category: "Languages", level: "Intermediate" },
 
   // ── Tools ────────────────────────────────────────
-  { name: "Android Studio", category: "Tools", level: "Advanced" },
-  { name: "VS Code", category: "Tools", level: "Advanced" },
+  { name: "Android Studio", category: "Tools", level: "Intermediate" },
+  { name: "VS Code", category: "Tools", level: "Intermediate" },
   { name: "Git", category: "Tools", level: "Intermediate" },
   { name: "GitHub", category: "Tools", level: "Intermediate" },
   { name: "Postman", category: "Tools", level: "Intermediate" },

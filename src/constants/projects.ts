@@ -168,10 +168,9 @@ export const PROJECTS: Project[] = [
     ],
 
     results: [
-      { value: "< 200ms", label: "Task sync latency" },
-      { value: "100%", label: "Offline functionality" },
-      { value: "60fps", label: "UI rendering" },
-      { value: "0", label: "Data loss incidents" },
+      { value: "Real-time", label: "Multi-device sync" },
+      { value: "Offline", label: "Works without network" },
+      { value: "2", label: "Sign-in methods" },
     ],
   },
 
@@ -265,6 +264,7 @@ export const PROJECTS: Project[] = [
     images: {
       cover: "cover.webp",
       thumbnail: "thumbnail.webp",
+      cardScreens: ["home_screen.webp", "set_wallpaper_screen.webp"],
       hero: "hero.webp",
       screens: [
         {
@@ -426,6 +426,7 @@ export const PROJECTS: Project[] = [
     images: {
       cover: "cover.webp",
       thumbnail: "thumbnail.webp",
+      cardScreens: ["home_screen.webp", "gameplay_screen.webp"],
       hero: "screens/home_screen.webp",
       screens: [
         {
@@ -519,6 +520,7 @@ export const PROJECTS: Project[] = [
   {
     slug: "novastore",
     featured: true,
+    label: "UI Concept",
     type: "mobile",
     name: "NovaStore",
     tagline: "Premium E-commerce, Reimagined.",
@@ -583,6 +585,7 @@ export const PROJECTS: Project[] = [
     images: {
       cover: "cover.webp",
       thumbnail: "thumbnail.webp",
+      cardScreens: ["home_screen1.webp", "shopping_cart_screen.webp"],
       hero: "screens/splash_screen.webp",
       screens: [
         {
@@ -643,14 +646,14 @@ export const PROJECTS: Project[] = [
     ],
 
     results: [
-      { value: "60fps", label: "Fluid UI Transitions" },
-      { value: "0", label: "Frame Drops" },
-      { value: "100%", label: "Premium Feel" },
+      { value: "14", label: "Screens designed & built" },
+      { value: "60fps", label: "Target animation smoothness" },
     ],
   },
   {
     slug: "foodie",
     featured: true,
+    label: "UI Concept",
     type: "mobile",
     name: "Foodie",
     tagline: "Hot, authentic meals at your doorstep in minutes.",
@@ -716,6 +719,7 @@ export const PROJECTS: Project[] = [
     images: {
       cover: "cover.webp",
       thumbnail: "thumbnail.webp",
+      cardScreens: ["home_screen1.webp", "food_details_screen.webp"],
       hero: "screens/splash_screen.webp",
       screens: [
         {
